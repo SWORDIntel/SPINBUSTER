@@ -1,0 +1,82 @@
+# Python Virtual Environments
+**/dashboard_venv/
+**/security_dashboard_venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Backup Files
+*.bak
+*.backup
+
+# Dependencies Installation Markers
+**/.dependencies_installed
+**/.security_deps_installed
+
+# System Files
+.localized
+
+# Cache Directories
+.cache/
+*.cache
+
+# Security Analysis Output
+*.evidence
+*.forensics
+analysis_output/
+
+# Executive Reports (if generated)
+executive_reports/
+*.report
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Runtime Files
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage Reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
