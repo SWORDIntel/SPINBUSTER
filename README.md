@@ -1,6 +1,10 @@
-# 🚨 Vulnerability Executive Dashboards
+# 🚨 SPINBUSTER - Vulnerability Executive Dashboards
 
 **Professional Security Analysis Tools for Business Leadership**
+
+![Security Analysis](https://img.shields.io/badge/Security-Analysis-red)
+![Defensive%20Only](https://img.shields.io/badge/Purpose-Defensive%20Only-green)
+![Executive%20Ready](https://img.shields.io/badge/Audience-Executive%20Ready-blue)
 
 ## Overview
 
