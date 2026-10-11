@@ -232,4 +232,7 @@ This repository focuses on **defensive security analysis only**. Contributions s
 *Repository Version: 1.0*
 *Last Updated: 2025-09-19*
 *Security Classification: Defensive Analysis Tools*
-*License: MIT (Defensive Use Only)*
+
+## License
+
+This project is licensed under the **SWORD Restricted Source Licence v1.0 (SRSL-1.0)**. Personal and non-commercial use is permitted under its terms; commercial exploitation requires a separate written agreement. See [LICENSE](LICENSE).
